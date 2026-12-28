@@ -31,6 +31,20 @@ Learning Outcomes
 - User input and validation
 - Basic data analysis
 
+## Project Screenshots
+
+### Student Report
+![Student Report](screenshots/student-report.png)
+
+### Input Validation
+![Input Validation](screenshots/input-validation.png)
+
+### Duplicate Name Prevention
+![Duplicate Check](screenshots/duplicate-check.png)
+
+### Class Summary
+![Class Summary](screenshots/class-summary.png)
+
 Author
 
 Sadhana Viswanathan
